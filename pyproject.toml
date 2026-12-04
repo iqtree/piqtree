@@ -60,7 +60,7 @@ extra = ["cogent3[extra]"]
 [dependency-groups]
 dev = [
     "cibuildwheel==4.3.5",
-    "delvewheel==1.13.2",
+    "delvewheel==1.13.3",
     "scriv",
     { include-group = "test" },
     { include-group = "lint" },

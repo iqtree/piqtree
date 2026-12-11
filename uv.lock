@@ -560,7 +560,7 @@ wheels = [
 
 [[package]]
 name = "cogent3"
-version = "2026.11.17"
+version = "2026.12.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "charset-normalizer" },
@@ -574,9 +574,9 @@ dependencies = [
     { name = "typeguard" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d0/a7/a1ed60ee28e7a7b0ada8a28cd58e2c80404a71a7884050738cee0616fd66/cogent3-2026.11.17.tar.gz", hash = "sha256:226aa27e9a6b0c2ed68827e19b8c731765eeab6fbeadd1851bdbf1e21f76eb0f", size = 17194604, upload-time = "2026-11-17T22:39:35.281Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/83/0087f007602726580fe966a59dcfc8d5ddf95b8fe97b8bb22f8ba382baab/cogent3-2026.12.6.tar.gz", hash = "sha256:d7f3e4152d902d04417349606ef961e59cf4d23d3066150b8f8dbae8c7703e0a", size = 17192451, upload-time = "2026-12-06T23:46:01.975Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/17/bb/bdd50fffc67b53d641326363a6a555cf695c459ba8118a894c49d9371a22/cogent3-2026.11.17-py3-none-any.whl", hash = "sha256:6e815f64c6087bd0f51d81376e1831f529ffc0460ab47558b6eb3a4728f8407b", size = 711950, upload-time = "2026-11-17T22:39:33.032Z" },
+    { url = "https://files.pythonhosted.org/packages/38/45/b46635118cea2a1efaf6828d8173c4f4bf4f3f259455ee83342de17986bc/cogent3-2026.12.6-py3-none-any.whl", hash = "sha256:a678956602677bef0c2a30b164a1e5086b20f59b304ad837ae6b3077bb02d66e", size = 709779, upload-time = "2026-12-06T23:46:00.188Z" },
 ]
 
 [package.optional-dependencies]
@@ -751,14 +751,14 @@ wheels = [
 
 [[package]]
 name = "delvewheel"
-version = "1.13.2"
+version = "1.13.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pefile" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9e/9b/ace748c3166f6668b4b4eb6c6b57fafb6bea358f948f7a2762c2051be9b1/delvewheel-1.13.2.tar.gz", hash = "sha256:e04b40d8186d80d3ef74dc8571b5d15026b7a8858e89312692a2b09fbcc67b0e", size = 64916, upload-time = "2026-10-09T14:13:18.316Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cc/99/9e16f6b174f38e4a15051a35182331f6672d9130997fd427736340c3fadc/delvewheel-1.13.4.tar.gz", hash = "sha256:e86970563bb34d11e705ccadc6cec9e261f29be065aebd82448e2bf87dae509d", size = 64898, upload-time = "2026-12-01T19:59:13.717Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e4/05/ed05a24fb628232b68c4a0c701865bf0c2b3eb79cfbd14b1cde11c55edea/delvewheel-1.13.2-py3-none-any.whl", hash = "sha256:acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816", size = 60391, upload-time = "2026-10-09T14:13:16.998Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/f7/c6ce0a2069148e573b3f93761f763489a20167a7af8bc41fb39b3158a066/delvewheel-1.13.4-py3-none-any.whl", hash = "sha256:30bf2b6397e33a2523abf0a318eeb2bfa4960d3ce543c7bf65097fa8c981010f", size = 60423, upload-time = "2026-12-01T19:59:12.262Z" },
 ]
 
 [[package]]
@@ -1322,7 +1322,7 @@ wheels = [
 
 [[package]]
 name = "jupytext"
-version = "1.19.7"
+version = "1.19.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "markdown-it-py" },
@@ -1331,23 +1331,23 @@ dependencies = [
     { name = "packaging" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/73/d5/b3bea5a85c57f79affd632b1a844417dc3f99063a99463f1a725b8c6c4a1/jupytext-1.19.7.tar.gz", hash = "sha256:5d440c437d7784edee1b2ff3a652420164c30f110cd8441189dfc2df766fde68", size = 4619152, upload-time = "2026-11-21T23:05:02.734Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/56/d9/fd8050d6a8a0a7ddbbfe4eba46fa82328ca40f751ddb4834aaa8472c13e0/jupytext-1.19.8.tar.gz", hash = "sha256:ba399ad73f3e25800852c58c70abebf97f1ff3d737a7a967e52724ca2fc73716", size = 4621599, upload-time = "2026-12-06T20:44:15.753Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bd/39/91092aadbcf43fb137492134f2509279355f826954304f9e8ef15c41e78c/jupytext-1.19.7-py3-none-any.whl", hash = "sha256:bbd4724f403841b4f3c439b64fcfb0a674b874e0e0ae02f2a23b7ba77382ada2", size = 233071, upload-time = "2026-11-21T23:05:00.678Z" },
+    { url = "https://files.pythonhosted.org/packages/af/31/fa69357e2409ecc9b25ef1de08b4ec6e4243d8a5a73c89a95fd5f8d04c88/jupytext-1.19.8-py3-none-any.whl", hash = "sha256:b79a6d27cb865a10a8301745cd8bafe97efd8f7e2bd06f05598ec10d805ab13b", size = 234140, upload-time = "2026-12-06T20:44:14.124Z" },
 ]
 
 [[package]]
 name = "kaleido"
-version = "1.5.0"
+version = "1.5.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "choreographer" },
     { name = "logistro" },
     { name = "packaging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1e/0b/865d6c9393658888c9f256a6d9ffe745c23764ecbd92a4e6b995b1a16b5c/kaleido-1.5.0.tar.gz", hash = "sha256:e724bbdf94be097879793365afaeba2990ae43e932efaf9c8e2e8d8ad0f1cba0", size = 70412, upload-time = "2026-10-06T15:29:00.084Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/65/09/1355d65c03a9be73f6af76d13016b0615708f117d20f3ac2114ddc9353b8/kaleido-1.5.2.tar.gz", hash = "sha256:a1231ec1219783d7db2a58aeaccc4bee0783500fed0a5f1fe598fb54fbb67670", size = 69833, upload-time = "2026-11-18T22:00:29.508Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/07/86/73fa07ff24a29e14f3f44bc5729ef9897cb594dee983923a2bc7ebc4187f/kaleido-1.5.0-py3-none-any.whl", hash = "sha256:de301b73cc9fd6311e54b47087d3a7a5da3b7681ee9175e23b45dcffb4432ff2", size = 55816, upload-time = "2026-10-06T15:28:58.822Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/0b/33e6e63d23691c4561a8a60e14c458dffa350b72255350dfdd008d6d838a/kaleido-1.5.2-py3-none-any.whl", hash = "sha256:758ae0712881f3ecfa7bac10fdd4eff9597f6561d34b4802d6225191cca1bb17", size = 56288, upload-time = "2026-11-18T22:00:28.159Z" },
 ]
 
 [[package]]
@@ -2352,7 +2352,7 @@ provides-extras = ["extra"]
 [package.metadata.requires-dev]
 dev = [
     { name = "cibuildwheel", specifier = "==4.3.5" },
-    { name = "delvewheel", specifier = "==1.13.2" },
+    { name = "delvewheel", specifier = "==1.13.4" },
     { name = "mypy", specifier = "==2.4.1" },
     { name = "nanobind", specifier = "==3.1.0" },
     { name = "nox", specifier = ">=2025.2.9" },
@@ -3347,11 +3347,11 @@ wheels = [
 
 [[package]]
 name = "types-pyyaml"
-version = "6.0.12.20261122"
+version = "6.0.12.20261206"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/3d/fe/e4d32b089d06f3b5d2f3f1909b1cb450ce2e18ea6e2c1863d2b29ad0090e/types_pyyaml-6.0.12.20261122.tar.gz", hash = "sha256:7fa577c893a1db255cbb02320884ffcb97b7a219fe515bec6c5f15d5d3af41ed", size = 19093, upload-time = "2026-11-22T08:57:28.481Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/31/dd/e2571f7849bb0c7f9ce9f0808cce71474d88a270d9144096acb060102c11/types_pyyaml-6.0.12.20261206.tar.gz", hash = "sha256:1acf26554738b7149f32e6ee4337cbee0ac2223d385f8369fdfb0c2c6b70a44e", size = 19114, upload-time = "2026-12-06T09:35:27.316Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4c/71/8dc5553ca25c3a4799ce789f8300d2c3933d427585222c431c77450ed60d/types_pyyaml-6.0.12.20261122-py3-none-any.whl", hash = "sha256:689fbbe883b60471166dede9dba6ac0dbdbcf0ea98062d7ec195430f5bbdb009", size = 21356, upload-time = "2026-11-22T08:57:27.509Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/99/a59d343930592abb2e520c22d5c4538e71f62772cfe0f94b8d9061ffed9d/types_pyyaml-6.0.12.20261206-py3-none-any.whl", hash = "sha256:ff9edf01ca2e513a10bfee745e6be045dc4e835491ecb4b2c55b583bfc6675a6", size = 21375, upload-time = "2026-12-06T09:35:26.401Z" },
 ]
 
 [[package]]
